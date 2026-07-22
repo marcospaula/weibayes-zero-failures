@@ -46,6 +46,7 @@ fully checkable.
 
 | | |
 |---|---|
+| **Source** | Appendix A of the monograph cited below — anonymised at source: PN and SN appear as `XYZ`/`123` |
 | **N** | 60 units |
 | **State** | **all suspended** (right-censored) — **zero failures** |
 | **Σtᵢ** | 79,371 h |
@@ -248,6 +249,14 @@ And the original conclusion does survive: the redesigned item is better under **
 - **Abernethy, R. B.** (2006). *The New Weibull Handbook*, 5th ed. — ch. 6, Weibayes.
 - **Marquart, T. A.** (2012). "Best Practices for Fitting the 1-Parameter Weibull Distribution."
   *Annual Reliability and Maintainability Symposium (RAMS)*, IEEE. — Eq. 8, 9 and 10, the pivot point.
+- **de Paula, M.** (2018). *Repondo a confiabilidade do sistema de piloto automático de aeronaves:
+  confiabilidade do servomotor após as melhorias implantadas pelo fabricante.* Specialization
+  monograph, **Universidade Tecnológica Federal do Paraná (UTFPR)**, Curitiba. — the case study these
+  numbers come from. An earlier stage of the same work was presented at the **15th International
+  Reliability Symposium (SIC), 2017**.
+
+*The operator, the aircraft type, the OEM and the part number are deliberately not identified here,
+and are not named in the monograph either.*
 
 ## License
 
