@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this analysis or its method, please cite it as below."
+title: "Weibayes with zero failures — the full calculation, open for audit"
+abstract: >-
+  A worked, auditable reliability study of a redesigned component with 60 units
+  in service, 79,371 accumulated hours and zero failures. Using the 1-parameter
+  Weibull (Weibayes), it quantifies how much the headline result depends on
+  decisions — the assumed shape parameter beta and the confidence convention —
+  rather than on data, derives the beta-invariant pivot point, and tests (and
+  inverts) the sign rule printed in Marquart (2012). Every number is reproduced
+  from published sufficient statistics by verify.py, with no access to the raw
+  lifetimes.
+type: software
+authors:
+  - family-names: "de Paula"
+    given-names: "Marcos"
+repository-code: "https://github.com/marcospaula/weibayes-zero-failures"
+url: "https://github.com/marcospaula/weibayes-zero-failures"
+license: MIT
+date-released: 2026-07-22
+keywords:
+  - reliability engineering
+  - Weibayes
+  - Weibull analysis
+  - zero-failure testing
+  - censored data
+  - reproducible analysis
+references:
+  - type: report
+    title: >-
+      Repondo a confiabilidade do sistema de piloto automático de aeronaves:
+      confiabilidade do servomotor após as melhorias implantadas pelo fabricante
+    authors:
+      - family-names: "de Paula"
+        given-names: "Marcos"
+    year: 2018
+    institution:
+      name: "Universidade Tecnológica Federal do Paraná (UTFPR)"
+    location:
+      name: "Curitiba, Brazil"
+    notes: "Specialization monograph — the case study these numbers come from."
+  - type: book
+    title: "The New Weibull Handbook"
+    authors:
+      - family-names: "Abernethy"
+        given-names: "Robert B."
+    edition: "5th"
+    year: 2006
+    notes: "Chapter 6, Weibayes."
+  - type: conference-paper
+    title: "Best Practices for Fitting the 1-Parameter Weibull Distribution"
+    authors:
+      - family-names: "Marquart"
+        given-names: "T. A."
+    year: 2012
+    collection-title: "Annual Reliability and Maintainability Symposium (RAMS)"
+    publisher:
+      name: "IEEE"
+    notes: "Eq. 8, 9 and 10, the pivot point."
